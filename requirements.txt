@@ -1,0 +1,13 @@
+# Versions of the environment the thesis results were produced with
+torch==2.13.0
+numpy==2.4.6
+pandas==3.0.5
+matplotlib==3.11.1
+scipy==1.17.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+PyWavelets==1.9.0
+tqdm==4.70.0
+# only needed to download fresh data (download_data.py)
+yfinance==1.7.0
+pandas_market_calendars==5.4.0
